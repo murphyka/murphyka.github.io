@@ -15,15 +15,15 @@ The syllabus can be found [here](/assets/pdf/CS375H_Fall_2026_syllabus.pdf).
 
 The course included a semester-long project arc to build an explainer on a topic from ML.  The finished explainers came out great!
 
-[Feature lifting (Pragya Birla)](/assets/html/cs375h_pragya_explainer.html)
-[Adaptive optimizers (Ali Elbeyali)](https://ayi231.github.io/adaptive-optimizer-explainer/)
-[You can't see the loss (Franco Giovannetti)](https://giovannettif.github.io/loss-visualizer/)
-[Feature lifting (Joseph Juchniewicz)](https://unoboomo.github.io/Feature-Lifting-Explainer/)
-[Feature lifting: When straight lines become curves (Lohitha Kalepu)](https://lohithakalepu.github.io/feature-lifting-explainer/)
-[Why doesn't your optimizer go downhill? (Kanika)](https://kanikasure.github.io/optimizer-explainer/)
-[Feature lifting: A straight line, or not? (Zara Merchant)](https://fbm444.github.io/cs375-explainer/)
-[Optimizers exploration tool (Burhan Naveed)](https://burhannaveed0.github.io/optimizers-explorable/#playground)
-[Make it linear (Om Rama)](https://ml-project4-final.vercel.app/)
+[Feature lifting (Pragya Birla)](/assets/html/cs375h_pragya_explainer.html)<br>
+[Adaptive optimizers (Ali Elbeyali)](https://ayi231.github.io/adaptive-optimizer-explainer/)<br>
+[You can't see the loss (Franco Giovannetti)](https://giovannettif.github.io/loss-visualizer/)<br>
+[Feature lifting (Joseph Juchniewicz)](https://unoboomo.github.io/Feature-Lifting-Explainer/)<br>
+[Feature lifting: When straight lines become curves (Lohitha Kalepu)](https://lohithakalepu.github.io/feature-lifting-explainer/)<br>
+[Why doesn't your optimizer go downhill? (Kanika)](https://kanikasure.github.io/optimizer-explainer/)<br>
+[Feature lifting: A straight line, or not? (Zara Merchant)](https://fbm444.github.io/cs375-explainer/)<br>
+[Optimizers exploration tool (Burhan Naveed)](https://burhannaveed0.github.io/optimizers-explorable/#playground)<br>
+[Make it linear (Om Rama)](https://ml-project4-final.vercel.app/)<br>
 [Feature lifting (Carlin Verano)](https://carlinnv.github.io/Feature-Lifting-Explainer/)
 
 ## Spring 2026: Explainable AI (CS 785)
